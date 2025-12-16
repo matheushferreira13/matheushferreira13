@@ -20,7 +20,6 @@ Habilidades & Competências
 * Análise de Dados
 * Power BI
 * Suporte Técnico e Diagnóstico Remoto
-* Interpretação de dados via **CAN (Controller Area Network)**
 * Pensamento Analítico e Resolução de Problemas
 * Elaboração de Relatórios e Indicadores de Desempenho (KPIs)
 * Desenvolvimento Web (em aprendizado contínuo)
